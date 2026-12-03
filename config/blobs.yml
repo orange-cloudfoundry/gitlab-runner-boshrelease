@@ -7,6 +7,6 @@ docker.tgz:
   object_id: bda0cfa1-a178-44cb-784e-46bacd79ec4a
   sha: sha256:061642059fa7f2ed9b2f04a327a951cff4249585cf04b2661c2a6539197c9962
 gitlab-runner-linux-amd64:
-  size: 143659394
-  object_id: 3a5a49e4-e439-4fb4-759e-0b95cf7bd82c
-  sha: sha256:9a2c76ff287ce55466fdbc2590fea700ac822515556c2fc6fbda8749eefe2fc0
+  size: 145184325
+  object_id: 86db37ea-1d21-4188-7e6b-04cfda446f36
+  sha: sha256:2288d49607e3593ca2494c2e790d13d5bdfe52da9f7be2526269e801d5691e4c
