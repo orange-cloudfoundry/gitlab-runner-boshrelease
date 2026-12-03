@@ -325,6 +325,8 @@ builds:
     version: 8.3.2
   b16f2b1d-610f-4d5e-7992-3fd4b3ea3cda:
     version: 12.1.2
+  b18a2f15-9dce-48e9-4028-44a123317f0f:
+    version: 25.2.3
   b1a15b78-116a-415f-7e6d-ddf065b8f0be:
     version: 20.8.1
   b21c4c26-5ce6-47ad-5fc7-6d6b15c9ed52:
