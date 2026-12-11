@@ -3,9 +3,9 @@ ctop:
   object_id: 95624bf2-17fb-4fe1-593f-33acbefa669b
   sha: sha256:b78374734ebe3d14b6edee3d5512c911c250d7fa7f3f964cb00acd3bc5a02a09
 docker.tgz:
-  size: 78759647
-  object_id: bda0cfa1-a178-44cb-784e-46bacd79ec4a
-  sha: sha256:061642059fa7f2ed9b2f04a327a951cff4249585cf04b2661c2a6539197c9962
+  size: 78853339
+  object_id: 3565addd-de7e-4f9c-4c0e-63f1492218a8
+  sha: sha256:6813af07af22b513006ef8c5a06ce9de8e19342274fdd300999ebd11ef5501d9
 gitlab-runner-linux-amd64:
   size: 145184325
   object_id: 86db37ea-1d21-4188-7e6b-04cfda446f36
